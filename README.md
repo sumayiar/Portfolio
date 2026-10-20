@@ -15,6 +15,7 @@ Static portfolio for Sumayia Rashid, a graduate student and full-stack software 
 
 ## Work Experience
 
+- `Summer 2027` Protiviti: Incoming Technology Consulting Intern
 - `July 2024 - August 2024` DNR Studios: Lead App Development Intern
 - `January 2024 - November 2024` Hunter College Computer Science Department: Teaching Assistant
 - `July 2022 - August 2022` Google: CSSI Scholar
