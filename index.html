@@ -36,7 +36,7 @@
     <div class="project">
       <p class="role">Graduate Student</p>
       <p>
-        I am a graduate student in data science exploring machine learning, data visualization, and human-centered digital experiences.
+        I am a graduate student studying data science and currently learning about machine learning, data visualization, and human-centered digital experiences.
         My work connects technical research, clear communication, and practical product design.
       </p>
       <p>
@@ -184,19 +184,15 @@
       <p class="role">Graduate Course Project · CUNY Graduate Center</p>
 
       <p>
-        An in-progress machine learning project for my M.S. in Data Science coursework. I am applying machine learning
-        techniques to a real-world problem while evaluating model strengths, limitations, bias, ethics, and societal impact.
-      </p>
-
-      <p>
-        By the end of the semester, recruiters can expect a documented project plan, Python-based analysis and model
-        workflow, final report with positive and negative findings, project deliverables, and a presentation designed
-        for both technical and general audiences.
+        Applying machine learning to TCGA breast cancer gene expression and clinical data, I am building a compact,
+        interpretable classifier for breast cancer subtypes. I am also testing whether survival models trained on one
+        age group hold up on another. The project compares several algorithms against explicit benchmarks and validates
+        them rigorously to guard against overfitting.
       </p>
 
       <ul>
-        <li><strong>Tools:</strong> Python, NumPy, Pandas, SciPy, and PyTorch.</li>
-        <li><strong>Focus:</strong> selecting appropriate techniques, completing computational tasks, and assessing model tradeoffs.</li>
+        <li><strong>Tools:</strong> Python, pandas, scikit-learn, scikit-survival, lifelines, matplotlib, and Jupyter.</li>
+        <li><strong>Focus:</strong> finding a gene panel of 50 or fewer genes that matches a full-gene model and beats the standard PAM50 panel on macro-F1, and testing whether Cox and random survival forest models transfer between patients under 50 and those 50 and over using C-index.</li>
         <li><strong>Deliverables:</strong> reproducible code, final analysis, written findings, and a final presentation.</li>
       </ul>
 
@@ -204,11 +200,23 @@
     </div>
 
     <div class="project">
-      <p class="project-year">Coming Soon</p>
+      <p class="project-year">Fall 2026</p>
       <h3>Data Mining Project</h3>
       <p class="role">Graduate Course Project · CUNY Graduate Center</p>
-      <p>An upcoming project from Advanced Data Mining with AI Agents. Project details coming soon.</p>
-      <span class="tag">Incoming Project</span>
+      <p>
+        A research project from Advanced Data Mining with AI Agents on detecting dementia from resting-state EEG. Using
+        the public OpenNeuro dataset (88 participants), I extracted relative band-power features with Welch’s method.
+        Theta and alpha power differed significantly across Alzheimer’s, frontotemporal dementia, and healthy controls,
+        matching the known slowing pattern in Alzheimer’s. I benchmarked logistic regression and random forests with
+        repeated stratified cross-validation. An EEG-based brain-age model gave a negative result, which I documented.
+        The next phase is a multi-agent AI framework for early detection and ongoing care.
+      </p>
+      <ul>
+        <li><strong>Tools:</strong> Python, Welch’s method, scikit-learn, and repeated stratified cross-validation.</li>
+        <li><strong>Focus:</strong> separating Alzheimer’s and frontotemporal dementia from healthy aging, and reporting model limits honestly.</li>
+        <li><strong>Deliverables:</strong> analysis scripts, figures, written progress reports, and a final multi-agent system.</li>
+      </ul>
+      <span class="tag">In Progress</span>
     </div>
 
     <div class="project">
