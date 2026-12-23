@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" fill="none">
+  <defs>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3a5145"/>
+      <stop offset="1" stop-color="#2c4137"/>
+    </linearGradient>
+    <path id="ray" d="M280 112v153"/>
+    <g id="left-buildings" stroke="#b59b68" stroke-width="1.35" stroke-linejoin="miter">
+      <path d="M64 444v-86h16v-28h15v-36h16v-29h28v18h17v30h15v34h16v97Z" fill="url(#tower)"/>
+      <path d="M73 435v-70h16v-28h15v-36h16v-26h10v26h17v20h15v34h16v80"/>
+      <path d="M112 312v119m8-119v119m8-119v119m8-112v112m8-100v100m8-88v88m-48-105v105m-8-92v92m-8-65v65" opacity=".75"/>
+      <path d="M157 444V312h13v-30h14v-35h12v-25h20v25h13v35h13v30h11v132Z" fill="url(#tower)"/>
+      <path d="M165 435V318h13v-30h14v-34h12v-23h5v23h13v34h13v30h10v117"/>
+      <path d="M188 305v127m8-153v153m8-168v168m8-168v168m8-153v153m8-127v127m8-103v103" opacity=".8"/>
+      <path d="M181 296h48m-44-8h40m-35-10h30" opacity=".75"/>
+    </g>
+  </defs>
+
+  <g stroke="#b59b68" stroke-linejoin="miter">
+    <path d="M28 466V164h21v-39h24V93h28V67h32V46h41V27h212v19h41v21h32v26h28v32h24v39h21v302Z" stroke-width="1.5"/>
+    <path d="M36 458V172h21v-40h24v-32h27V74h33V53h40V35h198v18h40v21h33v26h27v32h24v40h21v286" opacity=".75"/>
+    <path d="M49 215v-34m462 34v-34M190 43h180" opacity=".6"/>
+    <path d="m280 42 5 5-5 5-5-5Z" fill="#b59b68" stroke="none"/>
+    <g opacity=".72" stroke-width="1.2">
+      <use href="#ray" transform="rotate(-80 280 265)"/>
+      <use href="#ray" transform="rotate(-70 280 265)"/>
+      <use href="#ray" transform="rotate(-60 280 265)"/>
+      <use href="#ray" transform="rotate(-50 280 265)"/>
+      <use href="#ray" transform="rotate(-40 280 265)"/>
+      <use href="#ray" transform="rotate(-30 280 265)"/>
+      <use href="#ray" transform="rotate(-20 280 265)"/>
+      <use href="#ray" transform="rotate(-10 280 265)"/>
+      <use href="#ray"/>
+      <use href="#ray" transform="rotate(10 280 265)"/>
+      <use href="#ray" transform="rotate(20 280 265)"/>
+      <use href="#ray" transform="rotate(30 280 265)"/>
+      <use href="#ray" transform="rotate(40 280 265)"/>
+      <use href="#ray" transform="rotate(50 280 265)"/>
+      <use href="#ray" transform="rotate(60 280 265)"/>
+      <use href="#ray" transform="rotate(70 280 265)"/>
+      <use href="#ray" transform="rotate(80 280 265)"/>
+      <path d="M127 265a153 153 0 0 1 306 0M137 265a143 143 0 0 1 286 0"/>
+    </g>
+    <use href="#left-buildings"/>
+    <use href="#left-buildings" transform="translate(560 0) scale(-1 1)"/>
+    <g stroke-width="1.5" stroke-linejoin="miter">
+      <path d="M218 444V296h13v-36h12v-42h11v-32h12v-25h9v-20h10v20h9v25h12v32h11v42h12v36h13v148Z" fill="url(#tower)"/>
+      <path d="M226 435V303h13v-36h12v-42h11v-32h12v-25h12v25h12v32h11v42h12v36h13v132"/>
+      <path d="M246 312v119m8-152v152m8-183v183m9-214v214m9-239v239m9-214v214m9-183v183m8-152v152m8-119v119" opacity=".85"/>
+      <path d="M261 209h38m-33-12h28m-22-11h16" opacity=".8"/>
+      <path d="m280 150 3 4-3 4-3-4Z" fill="#b59b68" stroke="none"/>
+    </g>
+    <path d="M55 445h450v8H55Zm-8 8h466v8H47Zm-8 8h482v6H39Z" fill="url(#tower)" stroke-width="1.4"/>
+    <path d="M64 473h432M93 479h374" opacity=".65"/>
+  </g>
+</svg>

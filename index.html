@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Sumayia Rashid | Graduate Student</title>
   <meta name="description" content="Sumayia Rashid is a graduate student and software engineer working across full-stack development, behavioral UX, and data-informed product design." />
+  <link rel="icon" type="image/svg+xml" href="assets/deco-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -14,24 +16,47 @@
   <a class="skip-link" href="#content">Skip to content</a>
 
   <nav class="site-nav" aria-label="Primary navigation">
-    <a href="#home">Home</a>
-    <a href="#bio">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#work">Projects</a>
-    <a href="#education">Education</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#talks-media">Media</a>
+    <div class="nav-inner">
+      <a class="brand" href="#home" aria-label="Sumayia Rashid, home">
+        <span class="brand-mark" aria-hidden="true"><span>SR</span></span>
+        <span class="brand-name">Sumayia Rashid</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links">
+        Menu <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <div class="nav-links" id="primary-links">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#bio">About</a>
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#talks-media">Media</a>
+      </div>
+    </div>
   </nav>
 
   <main id="content">
-  <header id="home">
-    <h1 id="animated-name">Sumayia Rashid</h1>
-    <div class="divider"></div>
-    <h2>Graduate Student</h2>
+  <header id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span aria-hidden="true"></span> Portfolio</p>
+        <h1>Sumayia <em>Rashid</em></h1>
+        <p class="hero-role">Graduate Student in Data Science</p>
+        <p class="hero-description">I connect data science, software engineering, and human-centered design to build useful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#work">Explore projects <span aria-hidden="true">↗</span></a>
+          <a class="secondary-action" href="#bio">About me <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/deco-city.svg" alt="" width="560" height="500" />
+      </div>
+    </div>
   </header>
 
   <section id="bio">
-    <h2 class="section-title">Bio</h2>
+    <div class="section-heading"><span class="section-index" aria-hidden="true">01 / Profile</span><h2 class="section-title">About me</h2></div>
 
     <div class="project">
       <p class="role">Graduate Student</p>
@@ -41,182 +66,93 @@
       </p>
       <p>
         I earned a B.A. in Computer Science from Hunter College and am pursuing an M.S. in Data Science
-        at the CUNY Graduate Center.
+        at the CUNY Graduate Center. I am interested in pursuing a PhD in Computational Biology,
+        Biomedical Informatics, or Biomedical Data Science.
       </p>
-    </div>
-  </section>
-
-  <section id="interests">
-    <h2 class="section-title">Research Interests</h2>
-
-    <div class="project">
-      <p class="role">Human-Centered Software, Behavioral UX, and Applied AI</p>
-      <p>
-        I am interested in research that studies how people make decisions, where digital products create friction,
-        and how software can help users complete actions they already intend to take.
-      </p>
-      <ul>
-        <li>Human-computer interaction: reducing cognitive load, action burden, and choice overload in product flows.</li>
-        <li>Behavioral design: applying models such as BJ Fogg&apos;s Behavior Model and the CREATE Action Funnel to motivate action.</li>
-        <li>Human-centered AI: designing AI-assisted tools that produce clear, useful, and accountable outputs.</li>
-        <li>Data-informed UX: combining product analytics, qualitative feedback, and user behavior to improve decisions.</li>
-        <li>Applied domains: education, wellness, food access, scientific search, and everyday planning tools.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="leadership">
-    <h2 class="section-title">Leadership</h2>
-
-    <div class="project">
-      <p class="role">Leadership Experience</p>
-      <ul>
-        <li>Vice President, Girls Who Code.</li>
-        <li>Vice President, Computer Science Club.</li>
-        <li>Founding Secretary, Computer Science Club.</li>
-        <li>Student Ambassador.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="education">
-    <h2 class="section-title">Education</h2>
-
-    <div class="project">
-      <p class="project-year">August 2026 - Present</p>
-      <h3>CUNY Graduate Center</h3>
-      <p class="role">M.S. Data Science</p>
-      <p>Current coursework: Machine Learning, Data Visualization, and Advanced Data Mining with AI Agents.</p>
-    </div>
-
-    <div class="project">
-      <p class="project-year">August 2022 - May 2026</p>
-      <h3>Hunter College, CUNY</h3>
-      <p class="role">B.A. Computer Science</p>
-      <ul>
-        <li>Dean&apos;s List (2x).</li>
-        <li>Certificate of Appreciation for Student Ambassador leadership.</li>
-        <li>Mother&apos;s Day Scholarship recipient.</li>
-      </ul>
-    </div>
-
-    <div class="project">
-      <p class="project-year">2022</p>
-      <h3>Brooklyn Technical High School</h3>
-      <p class="role">Software Engineering Major</p>
-      <ul>
-        <li>Earned a high school diploma.</li>
-        <li>Earned an Advanced Regents Diploma.</li>
-        <li>Earned a major diploma in software engineering.</li>
-        <li>Completed seven computer science courses.</li>
-      </ul>
-      <p>
-        Relevant coursework: Cyber Security; AP Computer Science - Java;
-        AP Computer Science Principles; PLTW Digital Electronics with Arduino;
-        Web Development; Big Data: Warehousing and Analytics; Fundamentals of IT Infrastructure.
-      </p>
-    </div>
-  </section>
-
-  <section id="experience">
-    <h2 class="section-title">Work Experience</h2>
-
-    <div class="project">
-      <p class="project-year">Summer 2027</p>
-      <h3>Protiviti</h3>
-      <p class="role">Incoming Technology Consulting Intern</p>
-    </div>
-
-    <div class="project">
-      <p class="project-year">July 2024 - August 2024</p>
-      <h3>DNR Studios</h3>
-      <p class="role">Lead App Development Intern</p>
-      <ul>
-        <li>Developed a cross-platform word game for iOS and Android in C# using .NET MAUI.</li>
-        <li>Applied structured problem-solving to design and implement scalable game logic across two platforms.</li>
-        <li>Mentored by Stefani Hermanto.</li>
-      </ul>
-    </div>
-
-    <div class="project">
-      <p class="project-year">January 2024 - November 2024</p>
-      <h3>Hunter College Computer Science Department</h3>
-      <p class="role">Teaching Assistant</p>
-      <ul>
-        <li>Led lectures, code reviews, and tutoring sessions across Python, MIPS, and C++.</li>
-        <li>Supported student comprehension of foundational computer science and data structures concepts.</li>
-        <li>Used NumPy, Matplotlib, and Pandas to coordinate grading and analyze student performance patterns.</li>
-      </ul>
-    </div>
-
-    <div class="project">
-      <p class="project-year">July 2022 - August 2022</p>
-      <h3>Google</h3>
-      <p class="role">CSSI Scholar</p>
-      <ul>
-        <li>Completed an intensive, project-based curriculum in HTML, CSS, and JavaScript taught by Google engineers.</li>
-        <li>Built 15 individual coding projects applying core programming concepts including variables, data types, and functions.</li>
-        <li>Delivered a collaborative final project presentation to Google employees and community leaders.</li>
-      </ul>
-      <div class="project-links">
-        <a href="assets/certifications/google-cssi.pdf" target="_blank" rel="noopener noreferrer">View certificate →</a>
-      </div>
-    </div>
-
-    <div class="project">
-      <p class="project-year">June 2021 - March 2022</p>
-      <h3>Con Edison</h3>
-      <p class="role">eGIS Intern</p>
-      <ul>
-        <li>Cleaned 250 incorrect rows from a dataset using geospatial analysis tools.</li>
-        <li>Debugged and refactored a legacy GIS system while applying QA testing to validate data integrity.</li>
-        <li>Presented upgraded Area Profile System findings to 300+ employees using geocoding, network analysis, and topographic production.</li>
-      </ul>
     </div>
   </section>
 
   <section id="work">
-    <h2 class="section-title">Selected Projects</h2>
+    <div class="section-heading"><span class="section-index" aria-hidden="true">02 / Portfolio</span><h2 class="section-title">Selected Projects</h2></div>
 
     <div class="project">
       <p class="project-year">Fall 2026</p>
-      <h3>Machine Learning Research Project</h3>
-      <p class="role">Graduate Course Project · CUNY Graduate Center</p>
+      <h3>Machine Learning for Breast Cancer Subtyping and Survival Prediction</h3>
+      <p class="role">Machine Learning Research · CUNY Graduate Center</p>
 
       <p>
-        Applying machine learning to TCGA breast cancer gene expression and clinical data, I am building a compact,
-        interpretable classifier for breast cancer subtypes. I am also testing whether survival models trained on one
-        age group hold up on another. The project compares several algorithms against explicit benchmarks and validates
-        them rigorously to guard against overfitting.
+        I investigated whether a small gene panel could classify five breast cancer subtypes and whether survival
+        models trained on one age group performed well on another. I used 981 labeled TCGA-BRCA tumors for training
+        and testing with an 80/20 split, plus 1,756 METABRIC tumors for external validation.
       </p>
-
-      <ul>
-        <li><strong>Tools:</strong> Python, pandas, scikit-learn, scikit-survival, lifelines, matplotlib, and Jupyter.</li>
-        <li><strong>Focus:</strong> finding a gene panel of 50 or fewer genes that matches a full-gene model and beats the standard PAM50 panel on macro-F1, and testing whether Cox and random survival forest models transfer between patients under 50 and those 50 and over using C-index.</li>
-        <li><strong>Deliverables:</strong> reproducible code, final analysis, written findings, and a final presentation.</li>
-      </ul>
-
-      <span class="tag">In Progress · Expected December 2026</span>
+      <p>
+        For subtyping, I selected 50 genes with elastic net and trained a logistic regression classifier. Gene
+        selection ran inside each cross-validation fold, and I scored the held-out test set once. The panel reached
+        0.87 macro-F1 on TCGA, compared with 0.89 for the 5,000 most variable genes and 0.92 for PAM50.
+        The confidence interval for the difference from PAM50 ranged from -0.13 to 0.01.
+      </p>
+      <p>
+        On METABRIC, the panel scored 0.66 macro-F1 versus 0.77 for PAM50. The datasets used different platforms,
+        RNA sequencing and microarrays, and the panel had low recall for the Normal-Like subtype.
+      </p>
+      <figure class="project-mock">
+        <img src="assets/projects/breast-cancer-external-validation.webp" alt="METABRIC macro-F1 was 0.77 for PAM50 and 0.66 for the selected 50-gene panel" loading="lazy" decoding="async" />
+        <figcaption>External subtype validation on METABRIC, with bootstrap 95% confidence intervals.</figcaption>
+      </figure>
+      <p>
+        On METABRIC, a Cox model trained on women under 50 scored 0.56 C-index on women aged 50 and over,
+        compared with 0.65 for a model trained on the older group. Transfer in the other direction held up in
+        this evaluation. A model trained on an equally sized sample of older women scored 0.62 on the older group.
+      </p>
+      <figure class="project-mock">
+        <img src="assets/projects/breast-cancer-age-transfer.webp" alt="Cox model C-index on METABRIC was 0.65 for same-group training and 0.56 for younger-to-older transfer, and 0.62 and 0.63 respectively for testing on the younger group" loading="lazy" decoding="async" />
+        <figcaption>Survival model performance across age groups on METABRIC, with 95% confidence intervals.</figcaption>
+      </figure>
+      <p>
+        The subtype labels came from PAM50 genes. TCGA follow-up was about 25 months, and the younger TCGA group
+        had only 36 events, limiting conclusions about survival across age groups.
+      </p>
+      <p>
+        Tools included Python, pandas, scikit-learn, scikit-survival, lifelines, matplotlib, and Jupyter.
+      </p>
+      <div class="project-links">
+        <a href="assets/projects/breast-cancer-ml-research-presentation.pdf" target="_blank" rel="noopener noreferrer">View research presentation (PDF) →</a>
+      </div>
+      <span class="tag">Final Class Research Project</span>
     </div>
 
     <div class="project">
       <p class="project-year">Fall 2026</p>
-      <h3>Data Mining Project</h3>
-      <p class="role">Graduate Course Project · CUNY Graduate Center</p>
+      <h3>A Multi-Agent System for EEG-Based Dementia Detection</h3>
+      <p class="role">Advanced Data Mining with AI Agents · CUNY Graduate Center</p>
       <p>
-        A research project from Advanced Data Mining with AI Agents on detecting dementia from resting-state EEG. Using
-        the public OpenNeuro dataset (88 participants), I extracted relative band-power features with Welch’s method.
-        Theta and alpha power differed significantly across Alzheimer’s, frontotemporal dementia, and healthy controls,
-        matching the known slowing pattern in Alzheimer’s. I benchmarked logistic regression and random forests with
-        repeated stratified cross-validation. An EEG-based brain-age model gave a negative result, which I documented.
-        The next phase is a multi-agent AI framework for early detection and ongoing care.
+        I built and evaluated a Python pipeline to explore whether resting-state EEG could screen for dementia
+        and distinguish Alzheimer’s disease from frontotemporal dementia. The study used 88 participants from
+        OpenNeuro: 36 with Alzheimer’s, 23 with frontotemporal dementia, and 29 healthy controls.
+      </p>
+      <p>
+        Specialized agents used band power, connectivity, and locality across 19 EEG channels. The pipeline
+        screened for dementia, attempted to distinguish the two conditions, and flagged uncertain cases for review.
+        I compared its performance with a simple band-power baseline using cross-validation.
       </p>
       <ul>
-        <li><strong>Tools:</strong> Python, Welch’s method, scikit-learn, and repeated stratified cross-validation.</li>
-        <li><strong>Focus:</strong> separating Alzheimer’s and frontotemporal dementia from healthy aging, and reporting model limits honestly.</li>
-        <li><strong>Deliverables:</strong> analysis scripts, figures, written progress reports, and a final multi-agent system.</li>
+        <li><strong>Screening:</strong> sensitivity was 0.85 ± 0.12 and specificity was 0.73 ± 0.18.</li>
+        <li><strong>Differential classification:</strong> balanced accuracy was 0.36 ± 0.15, compared with 0.50 for chance.</li>
+        <li><strong>Overall:</strong> three-class accuracy was 0.24 ± 0.07, below the band-power baseline of 0.54 ± 0.11. The review step referred every flagged case.</li>
+        <li><strong>Tools:</strong> Python, scikit-learn, Welch’s method, and stratified cross-validation.</li>
       </ul>
-      <span class="tag">In Progress</span>
+      <p>
+        The results are limited by the small, single-dataset sample and variation across folds. Next steps include
+        a permutation test, a simpler differential model, and checking whether EEG features track cognitive scores.
+      </p>
+      <figure class="project-mock">
+        <img src="assets/projects/eeg-dementia-system-architecture.webp" alt="Architecture showing EEG feature agents, screening and differential agents, a review step, and reporting" loading="lazy" decoding="async" />
+        <figcaption>System architecture from the final research presentation.</figcaption>
+      </figure>
+      <div class="project-links">
+        <a href="assets/projects/eeg-dementia-research-presentation.pdf" target="_blank" rel="noopener noreferrer">View research presentation (PDF) →</a>
+      </div>
+      <span class="tag">Final Class Research Project</span>
     </div>
 
     <div class="project">
@@ -359,11 +295,139 @@
       </div>
     </div>
 
-    <div class="skyline"></div>
+  </section>
+
+  <section id="experience">
+    <div class="section-heading"><span class="section-index" aria-hidden="true">03 / Career</span><h2 class="section-title">Work Experience</h2></div>
+
+    <div class="project">
+      <p class="project-year">Summer 2027</p>
+      <h3>Protiviti</h3>
+      <p class="role">Incoming Technology Consulting Intern</p>
+    </div>
+
+    <div class="project">
+      <p class="project-year">July 2024 - August 2024</p>
+      <h3>DNR Studios</h3>
+      <p class="role">Lead App Development Intern</p>
+      <ul>
+        <li>Developed a cross-platform word game for iOS and Android in C# using .NET MAUI.</li>
+        <li>Applied structured problem-solving to design and implement scalable game logic across two platforms.</li>
+        <li>Mentored by Stefani Hermanto.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <p class="project-year">January 2024 - November 2024</p>
+      <h3>Hunter College Computer Science Department</h3>
+      <p class="role">Teaching Assistant</p>
+      <ul>
+        <li>Led lectures, code reviews, and tutoring sessions across Python, MIPS, and C++.</li>
+        <li>Supported student comprehension of foundational computer science and data structures concepts.</li>
+        <li>Used NumPy, Matplotlib, and Pandas to coordinate grading and analyze student performance patterns.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <p class="project-year">July 2022 - August 2022</p>
+      <h3>Google</h3>
+      <p class="role">CSSI Scholar</p>
+      <ul>
+        <li>Completed an intensive, project-based curriculum in HTML, CSS, and JavaScript taught by Google engineers.</li>
+        <li>Built 15 individual coding projects applying core programming concepts including variables, data types, and functions.</li>
+        <li>Delivered a collaborative final project presentation to Google employees and community leaders.</li>
+      </ul>
+      <div class="project-links">
+        <a href="assets/certifications/google-cssi.pdf" target="_blank" rel="noopener noreferrer">View certificate →</a>
+      </div>
+    </div>
+
+    <div class="project">
+      <p class="project-year">June 2021 - March 2022</p>
+      <h3>Con Edison</h3>
+      <p class="role">eGIS Intern</p>
+      <ul>
+        <li>Cleaned 250 incorrect rows from a dataset using geospatial analysis tools.</li>
+        <li>Debugged and refactored a legacy GIS system while applying QA testing to validate data integrity.</li>
+        <li>Presented upgraded Area Profile System findings to 300+ employees using geocoding, network analysis, and topographic production.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-heading"><span class="section-index" aria-hidden="true">04 / Studies</span><h2 class="section-title">Education</h2></div>
+
+    <div class="project">
+      <p class="project-year">August 2026 - Present</p>
+      <h3>CUNY Graduate Center</h3>
+      <p class="role">M.S. Data Science</p>
+      <p>Current coursework: Machine Learning, Data Visualization, and Advanced Data Mining with AI Agents.</p>
+    </div>
+
+    <div class="project">
+      <p class="project-year">August 2022 - May 2026</p>
+      <h3>Hunter College, CUNY</h3>
+      <p class="role">B.A. Computer Science</p>
+      <ul>
+        <li>Dean&apos;s List (2x).</li>
+        <li>Certificate of Appreciation for Student Ambassador leadership.</li>
+        <li>Mother&apos;s Day Scholarship recipient.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <p class="project-year">2022</p>
+      <h3>Brooklyn Technical High School</h3>
+      <p class="role">Software Engineering Major</p>
+      <ul>
+        <li>Earned a high school diploma.</li>
+        <li>Earned an Advanced Regents Diploma.</li>
+        <li>Earned a major diploma in software engineering.</li>
+        <li>Completed seven computer science courses.</li>
+      </ul>
+      <p>
+        Relevant coursework: Cyber Security; AP Computer Science - Java;
+        AP Computer Science Principles; PLTW Digital Electronics with Arduino;
+        Web Development; Big Data: Warehousing and Analytics; Fundamentals of IT Infrastructure.
+      </p>
+    </div>
+  </section>
+
+  <section id="interests">
+    <div class="section-heading"><span class="section-index" aria-hidden="true">05 / Research</span><h2 class="section-title">Research Interests</h2></div>
+
+    <div class="project">
+      <p class="role">Human-Centered Software, Behavioral UX, and Applied AI</p>
+      <p>
+        I am interested in research that studies how people make decisions, where digital products create friction,
+        and how software can help users complete actions they already intend to take.
+      </p>
+      <ul>
+        <li>Human-computer interaction: reducing cognitive load, action burden, and choice overload in product flows.</li>
+        <li>Behavioral design: applying models such as BJ Fogg&apos;s Behavior Model and the CREATE Action Funnel to motivate action.</li>
+        <li>Human-centered AI: designing AI-assisted tools that produce clear, useful, and accountable outputs.</li>
+        <li>Data-informed UX: combining product analytics, qualitative feedback, and user behavior to improve decisions.</li>
+        <li>Applied domains: education, wellness, food access, scientific search, and everyday planning tools.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="leadership">
+    <div class="section-heading"><span class="section-index" aria-hidden="true">06 / Community</span><h2 class="section-title">Leadership</h2></div>
+
+    <div class="project">
+      <p class="role">Leadership Experience</p>
+      <ul>
+        <li>Vice President, Girls Who Code.</li>
+        <li>Vice President, Computer Science Club.</li>
+        <li>Founding Secretary, Computer Science Club.</li>
+        <li>Student Ambassador.</li>
+      </ul>
+    </div>
   </section>
 
   <section id="certifications">
-    <h2 class="section-title">Certifications</h2>
+    <div class="section-heading"><span class="section-index" aria-hidden="true">07 / Credentials</span><h2 class="section-title">Certifications</h2></div>
 
     <div class="project">
       <div class="cert-grid">
@@ -489,7 +553,7 @@
   </section>
 
   <section id="talks-media">
-    <h2 class="section-title">Talks &amp; Media</h2>
+    <div class="section-heading"><span class="section-index" aria-hidden="true">08 / Features</span><h2 class="section-title">Talks &amp; Media</h2></div>
 
     <div class="project">
       <p class="project-year">2026</p>

@@ -1,40 +1,77 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const headerElements = Array.from(document.querySelectorAll("header > *"));
-  const revealTargets = Array.from(
-    document.querySelectorAll(".section-title, .project, .skyline, footer")
-  );
+  const nav = document.querySelector(".site-nav");
+  const toggle = nav?.querySelector(".menu-toggle");
+  if (!nav || !toggle) return;
 
-  headerElements.forEach((element, index) => {
-    element.style.transitionDelay = `${index * 140}ms`;
-    requestAnimationFrame(() => {
-      element.classList.add("is-visible");
-    });
-  });
+  const links = Array.from(nav.querySelectorAll(".nav-links a"));
+  const sections = links
+    .map((link) => document.getElementById(link.hash.slice(1)))
+    .filter(Boolean);
+  const mobile = window.matchMedia("(max-width: 900px)");
 
-  if (!("IntersectionObserver" in window)) {
-    revealTargets.forEach((element) => element.classList.add("is-visible"));
-    return;
+  function closeMenu() {
+    nav.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
   }
 
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) {
-          return;
-        }
+  function updateCurrentLink() {
+    const offset = nav.offsetHeight + Math.min(96, window.innerHeight * 0.12);
+    let current = sections[0];
 
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
-      });
-    },
-    {
-      threshold: 0.16,
-      rootMargin: "0px 0px -48px 0px",
+    sections.forEach((section) => {
+      if (section.getBoundingClientRect().top <= offset) current = section;
+    });
+
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+      current = sections[sections.length - 1];
     }
-  );
 
-  revealTargets.forEach((element, index) => {
-    element.style.transitionDelay = `${(index % 4) * 110}ms`;
-    observer.observe(element);
+    links.forEach((link) => {
+      if (current && link.hash === "#" + current.id) {
+        link.setAttribute("aria-current", "location");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+  }
+
+  nav.classList.add("is-ready");
+  toggle.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
   });
+
+  nav.addEventListener("click", (event) => {
+    if (event.target.closest("a")) closeMenu();
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!nav.contains(event.target)) closeMenu();
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && nav.classList.contains("is-open")) {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+
+  mobile.addEventListener("change", () => {
+    if (!mobile.matches) closeMenu();
+  });
+
+  let pending = false;
+  function scheduleUpdate() {
+    if (pending) return;
+    pending = true;
+    window.requestAnimationFrame(() => {
+      updateCurrentLink();
+      pending = false;
+    });
+  }
+
+  window.addEventListener("scroll", scheduleUpdate, { passive: true });
+  window.addEventListener("resize", scheduleUpdate);
+  window.addEventListener("load", scheduleUpdate);
+  updateCurrentLink();
 });
