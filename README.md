@@ -35,10 +35,10 @@ Static portfolio for Sumayia Rashid, a graduate student and full-stack software 
 ## Implementation
 
 - `index.html` contains the portfolio content and semantic section structure.
-- `style.css` contains the responsive Art Deco palette, typography, navigation, cards, and motion styling.
+- `style.css` contains the responsive blush palette, typography, navigation, cards, and motion styling.
 - `script.js` manages the mobile menu and active navigation links.
 - `just-cook-it-behavioral-ux-analysis.html` contains the deeper Just Cook It case study.
-- `assets/` contains the Art Deco artwork, project visuals, research presentations, team photography, credential files, and section icons.
+- `assets/` contains the lotus artwork, project visuals, research presentations, team photography, credential files, and section icons.
 
 ## Run Locally
 
